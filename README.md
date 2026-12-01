@@ -126,6 +126,7 @@ http://discoveryk12.com/
 - [Discovery Education](https://www.discoveryeducation.com): Topics in math, science, social studies, etc
 - [Ted Education](https://ed.ted.com)
 - [CK12](https://www.ck12.org/student/)
+- [PencilPage](https://pencilpage.com/): Free printable worksheet generators: handwriting and name tracing, math with answer keys, word searches, mazes and bingo, no sign-up
 
 ### Nature
 
