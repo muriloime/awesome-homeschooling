@@ -126,6 +126,7 @@ http://discoveryk12.com/
 - [Discovery Education](https://www.discoveryeducation.com): Topics in math, science, social studies, etc
 - [Ted Education](https://ed.ted.com)
 - [CK12](https://www.ck12.org/student/)
+- [Pastelki](https://pastelki.club) - Calm picture library for children 2-6 under the MIT license: download SVG or PNG to print as colouring pages or make flashcards.
 
 ### Nature
 
