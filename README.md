@@ -152,6 +152,7 @@ http://discoveryk12.com/
 
 - [How to smile](www.howtosmile.org): Classes in many topics: astronomy, climate, cooking, human body, etc
 - [The activity Mom](https://activity-mom.com)
+- [Super Easy Coloring](https://supereasycoloring.com/) - Ad-free printable bold-line coloring pages (US Letter and A4 PDFs) for toddlers and preschoolers ages 2–5, plus a free custom name coloring page generator.
 
 ### Room Setup
 
