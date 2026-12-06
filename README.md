@@ -83,6 +83,7 @@ http://discoveryk12.com/
 - [BedTime Math](http://bedtimemath.org)
 - [Phet simulations](https://phet.colorado.edu)
 - [MathPlayground](https://www.mathplayground.com/Triplets/index.html) - Games to train fast mental math
+- [Play Color by Number](https://playcolorbynumber.com/) - Free, ad-free K-5 math color-by-number, perler bead patterns, and printable name-tracing worksheets
 - [Fraction to Decimal Converter](https://flowser.net/p/Fraction-Decimal-Conversion) - Ad-free converter that shows the long division step by step, with a repeating-decimal chart
 
 ## Science
