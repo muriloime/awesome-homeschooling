@@ -120,6 +120,7 @@ http://discoveryk12.com/
 
 - [World Visits](https://www.tripsavvy.com/best-virtual-vacations-around-the-world-4799910)
 - [Virtual Visits](https://www.thoughtco.com/virtual-field-trips-4160925)
+- [Open Blank World Maps](https://github.com/world-geography/open-blank-world-maps): 18 free CC BY 4.0 watermark-free printable blank political maps and numbered teacher answer keys (US Letter & A4 PDFs + SVGs for world, 5 continents, and 12 national state/province maps), paired with free no-login interactive map quizzes at [World Geography](https://world-geography.com/)
 
 ## Miscellaneous
 
