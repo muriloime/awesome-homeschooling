@@ -84,6 +84,7 @@ http://discoveryk12.com/
 - [Phet simulations](https://phet.colorado.edu)
 - [MathPlayground](https://www.mathplayground.com/Triplets/index.html) - Games to train fast mental math
 - [Fraction to Decimal Converter](https://flowser.net/p/Fraction-Decimal-Conversion) - Ad-free converter that shows the long division step by step, with a repeating-decimal chart
+- [ihatemath.academy](https://ihatemath.academy) - Free math facts game for kindergarten to grade 4 (adding up to times tables and division), plus 110 printable worksheets with answer keys and short guides for parents. No ads, no sign-up.
 
 ## Science
 
