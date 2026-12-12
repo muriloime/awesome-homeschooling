@@ -45,6 +45,7 @@ This repository contains the best learning resources related to homeschooling I 
 | [ICTGames](http://ictgames.co.uk/)                                                                                | Free              | Free teacher-created games                   |
 | [Help Teaching](https://www.helpteaching.com/)                                                                    | Free              | Printable worksheets, tests, lessons, etc.   |
 | [Kids Worksheets Maker](https://kidsworksheetsmaker.com/)                                                         | Free        
+| [SpinWheelNames](https://spinwheelnames.com/classroom-name-picker) | Free, ad-supported, optional Premium | Random name picker wheel for lessons, with weighted odds, elimination mode, CSV import and share links |
 
 ## Advice
 
