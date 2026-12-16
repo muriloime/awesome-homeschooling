@@ -84,7 +84,7 @@ http://discoveryk12.com/
 - [Phet simulations](https://phet.colorado.edu)
 - [MathPlayground](https://www.mathplayground.com/Triplets/index.html) - Games to train fast mental math
 - [Fraction to Decimal Converter](https://flowser.net/p/Fraction-Decimal-Conversion) - Ad-free converter that shows the long division step by step, with a repeating-decimal chart
-- [15Q20M Math Placement Test](https://15q20m.com/math-placement-test) - Printable 15-question, 20-minute placement tests for grades 4 to 6, with the answer key on the last page
+- [15Q20M Math Placement Test](https://15q20m.com/math-placement-test) - Free printable placement tests for grades 4 to 6, 15 questions in 20 minutes, each with an answer key on the last page
 
 ## Science
 
