@@ -14,6 +14,7 @@ This repository contains the best learning resources related to homeschooling I 
   - [Code](#code)
   - [English](#english)
   - [Portuguese](#portuguese)
+  - [Chinese (Mandarin)](#chinese-mandarin)
   - [History](#history)
   - [Geography](#geography)
   - [Miscellaneous](#miscellaneous)
@@ -111,6 +112,10 @@ http://discoveryk12.com/
 - [Letter formation data + printable name tracing sheets](https://github.com/RayJ7/letter-formation-toolkit): 26-letter stroke order, start point and common-error dataset (CSV) plus a dependency-free script that prints a name tracing sheet
 
 ## Portuguese
+
+## Chinese (Mandarin)
+
+- [HSK Read](https://hskread.com/articles): Short graded Chinese stories written for each HSK level (mostly HSK 1-6), with optional pinyin and comprehension questions; the text is free to read, audio and word lookups need a free account
 
 ## History
 
