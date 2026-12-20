@@ -75,6 +75,8 @@ http://discoveryk12.com/
 
 ## Apps
 
+- [DrawMini](https://drawmini.com) - Free Paint 11 style drawing app in the browser for Mac, Linux and Chromebook, no account and no AI, work saved locally. Useful for art work at home when there is no Windows PC.
+
 ## Math
 
 - [XtraMath](https://xtramath.org)
