@@ -109,6 +109,7 @@ http://discoveryk12.com/
 - [reading eggs](https://readingeggs.com)
 - [Storyline Online](https://www.storylineonline.net): Many many stories read on youtube
 - [Letter formation data + printable name tracing sheets](https://github.com/RayJ7/letter-formation-toolkit): 26-letter stroke order, start point and common-error dataset (CSV) plus a dependency-free script that prints a name tracing sheet
+- [Spelling Bee Hive](https://www.spellingbeehive.com): Free spelling bee practice on the web, Android, iPhone and iPad: each word is read aloud, you type it and find out at once, with its definition, origin and an example sentence; nine levels, grade lists for 1st-8th grade and daily contests, no ads
 
 ## Portuguese
 
