@@ -45,6 +45,7 @@ This repository contains the best learning resources related to homeschooling I 
 | [ICTGames](http://ictgames.co.uk/)                                                                                | Free              | Free teacher-created games                   |
 | [Help Teaching](https://www.helpteaching.com/)                                                                    | Free              | Printable worksheets, tests, lessons, etc.   |
 | [Kids Worksheets Maker](https://kidsworksheetsmaker.com/)                                                         | Free        
+| [DrawMini worksheets](https://drawmini.com/worksheets/) | Free | 119 step by step drawing worksheets with QR codes to the same lesson in a free browser Paint, no account |
 
 ## Advice
 
