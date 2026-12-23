@@ -120,6 +120,7 @@ http://discoveryk12.com/
 
 - [World Visits](https://www.tripsavvy.com/best-virtual-vacations-around-the-world-4799910)
 - [Virtual Visits](https://www.thoughtco.com/virtual-field-trips-4160925)
+- [Quizoly geography quizzes](https://quizoly.com/en/c/geographie) - Free capital cities and flags quizzes by continent (Europe, Africa, Asia), each answer explained, no account needed.
 
 ## Miscellaneous
 
