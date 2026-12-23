@@ -94,6 +94,7 @@ http://discoveryk12.com/
 - [Club Sci Kidz](http://www.clubscikidzmd.com/blog/)
 - [NASA STEM](https://www.nasa.gov/stem/forstudents/k-4/index.html)
 - [Sandbox Physics](https://sandboxphysics.com/) - Interactive physics experiments with explanations in English and Chinese.
+- [HealthVietnam](https://healthvietnam.com) - 60 free browser-private clinical and anatomy calculators, 52 evidence-based health quizzes across 28 specialties, 5 downloadable clinical/nutrition AI skills, and localized public methodology guides (15-language directory; educational reference only, Zero-PHI).
 
 ## Code
 
