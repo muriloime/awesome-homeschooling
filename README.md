@@ -109,6 +109,7 @@ http://discoveryk12.com/
 - [reading eggs](https://readingeggs.com)
 - [Storyline Online](https://www.storylineonline.net): Many many stories read on youtube
 - [Letter formation data + printable name tracing sheets](https://github.com/RayJ7/letter-formation-toolkit): 26-letter stroke order, start point and common-error dataset (CSV) plus a dependency-free script that prints a name tracing sheet
+- [Cursive Cove](https://cursivecove.com/): Free printable cursive and handwriting worksheets (PDF), a 30-day cursive plan and a worksheet generator for your own words, no sign-up
 
 ## Portuguese
 
