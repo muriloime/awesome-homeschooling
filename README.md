@@ -84,6 +84,7 @@ http://discoveryk12.com/
 - [Phet simulations](https://phet.colorado.edu)
 - [MathPlayground](https://www.mathplayground.com/Triplets/index.html) - Games to train fast mental math
 - [Fraction to Decimal Converter](https://flowser.net/p/Fraction-Decimal-Conversion) - Ad-free converter that shows the long division step by step, with a repeating-decimal chart
+- [SkillXM （练学宝）](https://skillxm.cn) - Chinese primary-school practice tools: printable math worksheets, mental-arithmetic drills and level-placement tests for parents/teachers (freemium, Chinese-language site)
 
 ## Science
 
