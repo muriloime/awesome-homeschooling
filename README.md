@@ -109,6 +109,7 @@ http://discoveryk12.com/
 - [reading eggs](https://readingeggs.com)
 - [Storyline Online](https://www.storylineonline.net): Many many stories read on youtube
 - [Letter formation data + printable name tracing sheets](https://github.com/RayJ7/letter-formation-toolkit): 26-letter stroke order, start point and common-error dataset (CSV) plus a dependency-free script that prints a name tracing sheet
+- [Starlantern Printables](https://printables.deepfundai.com/): 101 printable 300 DPI watercolor picture books (ages 3–8, US Letter & A4 home printing) with 2 free complete sample PDFs (no signup) and optional bilingual English-Chinese pinyin glossaries.
 
 ## Portuguese
 
