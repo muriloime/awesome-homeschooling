@@ -84,6 +84,7 @@ http://discoveryk12.com/
 - [Phet simulations](https://phet.colorado.edu)
 - [MathPlayground](https://www.mathplayground.com/Triplets/index.html) - Games to train fast mental math
 - [Fraction to Decimal Converter](https://flowser.net/p/Fraction-Decimal-Conversion) - Ad-free converter that shows the long division step by step, with a repeating-decimal chart
+- [The $100 Patio Challenge](https://mikekhaytman.com/projects/patio-scale/#challenge-title) - Free printable scale drawing and budgeting lesson for grades 6 to 8, with two sample layouts and an answer key
 
 ## Science
 
