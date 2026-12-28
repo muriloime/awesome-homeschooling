@@ -94,6 +94,7 @@ http://discoveryk12.com/
 - [Club Sci Kidz](http://www.clubscikidzmd.com/blog/)
 - [NASA STEM](https://www.nasa.gov/stem/forstudents/k-4/index.html)
 - [Sandbox Physics](https://sandboxphysics.com/) - Interactive physics experiments with explanations in English and Chinese.
+- [Paper airplane science fair project](https://foldbase.net/learn/paper-airplane-science-fair-project) - Guide to testing paper airplanes, with hypotheses, variables and a data sheet to print; no sign-in required.
 
 ## Code
 
