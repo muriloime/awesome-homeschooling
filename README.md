@@ -126,6 +126,7 @@ http://discoveryk12.com/
 - [Discovery Education](https://www.discoveryeducation.com): Topics in math, science, social studies, etc
 - [Ted Education](https://ed.ted.com)
 - [CK12](https://www.ck12.org/student/)
+- [Puzzlesmithy puzzle makers](https://puzzlesmithy.com/tools): Free printable word search, crossword, sudoku, maze and word scramble makers with answer pages; no signup or watermark
 
 ### Nature
 
