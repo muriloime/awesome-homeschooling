@@ -94,6 +94,7 @@ http://discoveryk12.com/
 - [Club Sci Kidz](http://www.clubscikidzmd.com/blog/)
 - [NASA STEM](https://www.nasa.gov/stem/forstudents/k-4/index.html)
 - [Sandbox Physics](https://sandboxphysics.com/) - Interactive physics experiments with explanations in English and Chinese.
+- [Fun Physics Lab](https://play.google.com/store/apps/details?id=com.daeilsattic.physicslab) - 2D physics sandbox with 16 drawing tools and 120 goal-based experiments across kitchen, garden, magnets and more; free, works offline, 130 languages, no sign-up.
 
 ## Code
 
@@ -126,6 +127,7 @@ http://discoveryk12.com/
 - [Discovery Education](https://www.discoveryeducation.com): Topics in math, science, social studies, etc
 - [Ted Education](https://ed.ted.com)
 - [CK12](https://www.ck12.org/student/)
+- [Fruit Drop](https://play.google.com/store/apps/details?id=com.daeilsattic.fruitdrop) - Free fruit-matching puzzle for quick brain breaks: three touching fruits pop, four make a wider blast, five make a bigger one still; one-minute rounds, solo/NPC/online duels, 130 languages, Android.
 
 ### Nature
 
