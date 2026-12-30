@@ -65,6 +65,7 @@ This repository contains the best learning resources related to homeschooling I 
 - [PROS and CONS](https://www.weirdunsocializedhomeschoolers.com/homeschooling-pros-and-cons/#content)
 - [The Top Six Challenges of Homeschooling](https://babygizmo.com/top-six-challenges-homeschooling/)
 - [How to Homeschool](http://www.californiahomeschool.net/howTo/faq.htm)
+- [US homeschool laws by state](https://yearbound.org/homeschool-laws-dataset): notice, subjects, days, testing and records rules for all 50 states and DC with official sources ([open data](https://github.com/Year-bound/homeschool-laws), CC BY 4.0; not legal advice)
 - [Census.gov Home and Distance Learning Activities](https://www.census.gov/content/census/en/programs-surveys/sis/activities/distance-learning.html)
 - [Power my learning](https://powermylearning.org)
 - [Well Trained Mind](https://welltrainedmind.com/?v=19d3326f3137)
