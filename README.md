@@ -152,6 +152,7 @@ http://discoveryk12.com/
 
 - [How to smile](www.howtosmile.org): Classes in many topics: astronomy, climate, cooking, human body, etc
 - [The activity Mom](https://activity-mom.com)
+- [BrickBot Study Archive](https://sivochka.com/lego-catalog/en/) - Free catalog of 582 PDF building guides for the LEGO Education WeDo 2.0 robotics set, sorted by theme. You need the set itself.
 
 ### Room Setup
 
